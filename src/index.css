@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-serif: "Fraunces", serif;
+  --font-mono: "DM Mono", monospace;
+
+  --color-neutral-900: #2b2620;
+  --color-neutral-800: #3e3428;
+  --color-neutral-700: #5a4c3c;
+  --color-neutral-600: #7a6a57;
+  --color-neutral-400: #e4ded5;
+  --color-neutral-200: #f2eeea;
+  --color-neutral-100: #fbf6ef;
+  --color-neutral-50: #fdfbf7;
+  --color-neutral-0: #ffffff;
+
+  --color-sun-500: #edb63a;
+  --color-sun-300: #f5d98a;
+  --color-sun-200: #ffde7a;
+  --color-sun-50: #fff4dc;
+
+  --color-blue-500: #5769c6;
+
+  --color-terracotta-700: #9f3e1d;
+  --color-terracotta-600: #b7411b;
+  --color-terracotta-500: #c25a2e;
+  --color-terracotta-400: #e07a3f;
+
+  --color-rose-500: #c04a72;
+}
+
+@font-face {
+  font-family: "DM Mono";
+  src: url("./assets/fonts/dm-mono/DMMono-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Mono";
+  src: url("./assets/fonts/dm-mono/DMMono-Medium.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./assets/fonts/dm-sans/DMSans-VariableFont_opsz,wght.ttf")
+    format("truetype");
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("./assets/fonts/fraunces/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf")
+    format("truetype");
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("./assets/fonts/fraunces/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf")
+    format("truetype");
+  font-style: italic;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background: var(--color-neutral-100);
+    color: var(--color-neutral-900);
+  }
+}
+
+@layer components {
+}
+
+@layer utilities {
+  .text-preset-1 {
+    @apply font-serif font-normal text-[40px] leading-[1.2] tracking-[-0.5px];
+  }
+
+  .text-preset-2 {
+    @apply font-serif font-normal text-[32px] leading-[1.2] tracking-[-0.25px];
+  }
+
+  .text-preset-3 {
+    @apply font-serif font-normal text-[24px] leading-[1.4] tracking-[-0.2px];
+  }
+
+  .text-preset-4 {
+    @apply font-serif font-normal text-[20px] leading-[1.4] tracking-[-0.1px];
+  }
+
+  .text-preset-5 {
+    @apply font-sans font-normal text-[14px] leading-[1.2] tracking-normal;
+  }
+
+  .text-preset-6 {
+    @apply font-mono font-medium text-[14px] leading-[1.4] tracking-[2px];
+  }
+
+  .text-preset-7 {
+    @apply font-sans font-normal text-[12px] leading-[1.2] tracking-[0.4px];
+  }
+
+  .text-preset-8 {
+    @apply font-mono font-normal text-[12px] leading-[1.4] tracking-[2px];
+  }
+
+  .text-preset-9 {
+    @apply font-mono font-normal text-[12px] leading-[1.4] tracking-normal;
+  }
+
+  .text-preset-10 {
+    @apply font-mono font-normal text-[10px] leading-[1.4] tracking-[1px];
+  }
+
+  .text-preset-11 {
+    @apply font-serif font-medium text-[10px] leading-[1.4] tracking-[1px];
+  }
+}
