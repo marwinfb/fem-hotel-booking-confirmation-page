@@ -78,10 +78,8 @@ const BookingFeaturesSection = () => {
                       <div className="mb-2">
                           <h3 className="text-preset-3 text-neutral-900">{feature.title}</h3>
                           <p className="mt-2 text-preset-7 text-neutral-600">{feature.subtitle}</p>
-                          {
-                            feature.description ? (
-                              <p className="mt-4 text-preset-5 text-neutral-700">{feature.description}</p>
-                            ) : ( 
+
+                          {feature.description ? (<p className="mt-4 text-preset-5 text-neutral-700">{feature.description}</p>) : ( 
                             <div className="mt-4 flex flex-col items-stretch gap-2.5">
                               {feature.wifiCredentials && (
                                 Object.entries(feature.wifiCredentials).map(([credentialKey, credentialValue]) => (
@@ -92,8 +90,7 @@ const BookingFeaturesSection = () => {
                                 ))
                               )}
                             </div>
-                            )
-                          }
+                          )}
                       </div>
                   </div>
                 </div>
