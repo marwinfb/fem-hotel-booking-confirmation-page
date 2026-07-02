@@ -57,7 +57,7 @@ const featuresDetails: FeatureDetail[] = [
 
 const BookingFeaturesSection = () => {
   return (
-    <section className="grid grid-cols-1 gap-6">
+    <section className="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8 lg:grid-cols-3">
 
         {featuresDetails.map((feature) => (
             <article key={feature.id} className="rounded-2xl py-5 px-4 shadow-xl bg-neutral-50 border border-neutral-400">

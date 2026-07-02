@@ -4,7 +4,7 @@ import BarcodeIcon from "../assets/images/icon-barcode.svg";
 
 const BookingCardsSection = () => {
   return (
-    <div>
+    <div className="flex flex-col gap-6 items-center md:items-stretch md:justify-center md:flex-row md:gap-8">
       <WelcomeCard />
       <ReceiptCard />
     </div>
@@ -13,7 +13,7 @@ const BookingCardsSection = () => {
 
 function WelcomeCard() {
   return (
-    <article className="rounded-[20px] p-6 space-y-5 bg-radial-[at_75%_25%] from-terracotta-400 via-terracotta-500 to-terracotta-700 rotate-2 drop-shadow-2xl">
+    <article className="md:order-1 flex-1 w-full max-w-96 rounded-[20px] p-6 space-y-5 bg-radial-[at_75%_25%] from-terracotta-400 via-terracotta-500 to-terracotta-700 drop-shadow-2xl">
       <div className="border-t border-dotted border-terracotta-400 pt-4 flex justify-between">
         <Eyebrow variant="white">Welcome card</Eyebrow>
         <img src={SunIcon} alt="Sun icon" className="size-12.25" />
@@ -72,7 +72,7 @@ function ReceiptCard() {
   ];
   
   return (
-    <article className="mt-4 rounded-[20px] p-6 bg-neutral-50 space-y-5 border border-neutral-400 -rotate-2 drop-shadow-2xl">
+    <article className="flex-1 w-full max-w-96 not-target:rounded-[20px] p-6 bg-neutral-50 space-y-5 border border-neutral-400 drop-shadow-2xl">
       <div className="flex justify-between items-start border-b border-dashed border-neutral-400 pb-3">
         <div className="space-y-1">
           <Eyebrow variant="black">Receipt</Eyebrow>
